@@ -8,5 +8,5 @@ Here is the Zoom link for our class: https://us02web.zoom.us/j/82614028156?pwd=Z
 Check out the sidebar for access to resources, class notes/assignments and more!
 
 ## Student Repos: ##
-[Max](https://github.com/Dayvig/mtec2280insandouts)
+[Max](https://github.com/Dayvig/mtec2280insandouts)   
 [Arash](https://github.com/arashizadi/MTEC2280)
