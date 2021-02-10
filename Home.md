@@ -9,3 +9,4 @@ Check out the sidebar for access to resources, class notes/assignments and more!
 
 ## Student Repos: ##
 [Max](https://github.com/Dayvig/mtec2280insandouts)
+[Arash](https://github.com/arashizadi/MTEC2280)
