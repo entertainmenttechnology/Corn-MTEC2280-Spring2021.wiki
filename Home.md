@@ -10,6 +10,7 @@ Check out the sidebar for access to resources, class notes/assignments and more!
 ## Student Repos: ##
 [Arash](https://github.com/arashizadi/MTEC2280)  
 [Karla](https://github.com/Karlar14/InsAndOuts_Karla)   
+[Ling Mei](https://github.com/LingMeiWu/2280Assignments)    
 [Max](https://github.com/Dayvig/mtec2280insandouts)   
 [Mamadou](https://github.com/Mdiallo3356-ctech/InsAndOuts)    
 [Paolo](https://github.com/PDuran79/InsAndOuts_Paolo)    
