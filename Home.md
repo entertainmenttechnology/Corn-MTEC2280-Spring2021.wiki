@@ -11,5 +11,6 @@ Check out the sidebar for access to resources, class notes/assignments and more!
 [Arash](https://github.com/arashizadi/MTEC2280)  
 [Karla](https://github.com/Karlar14/InsAndOuts_Karla)   
 [Max](https://github.com/Dayvig/mtec2280insandouts)   
+[Paolo](https://github.com/PDuran79/InsAndOuts_Paolo)    
 [Steven](https://github.com/StevenCodez/MTEC2280)    
 [Zarina](https://github.com/Raketa9/InsandOuts_ZarinaBarsh)    
