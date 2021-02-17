@@ -10,3 +10,5 @@ Check out the sidebar for access to resources, class notes/assignments and more!
 ## Student Repos: ##
 [Max](https://github.com/Dayvig/mtec2280insandouts)   
 [Arash](https://github.com/arashizadi/MTEC2280)
+[Steven](https://github.com/StevenCodez/MTEC2280)
+[Zarina](https://github.com/Raketa9/InsandOuts_ZarinaBarsh)
