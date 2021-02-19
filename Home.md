@@ -14,7 +14,7 @@ Check out the sidebar for access to resources, class notes/assignments and more!
 [Max](https://github.com/Dayvig/mtec2280insandouts)   
 [Mamadou](https://github.com/Mdiallo3356-ctech/InsAndOuts)   
 [Mohamed](https://github.com/MohKarim18/Insandout_MohamedK)   
-[Poola](https://github.com/paolanayala/InsAndOuts_Paola)     
+[Paola](https://github.com/paolanayala/InsAndOuts_Paola)     
 [Paolo](https://github.com/PDuran79/InsAndOuts_Paolo)    
 [Shanice](https://github.com/shanicesmith98/InsAndOuts_Shanice)    
 [Steven](https://github.com/StevenCodez/MTEC2280)    
