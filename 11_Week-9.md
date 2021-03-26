@@ -14,7 +14,7 @@ Wednesday, 4/7, we will begin to work with Arduino! Be sure to have your kit on 
 * [What is Electric Power?](https://learn.sparkfun.com/tutorials/electric-power)   
 * [Series and Parallel Circuits](https://learn.sparkfun.com/tutorials/series-and-parallel-circuits) 
   
-Short Study: OOP (RECOMMENDED / EXTRA CREDIT)
+### **Short Study: OOP (RECOMMENDED / EXTRA CREDIT)**
 
 Using a former sketch as a starting point, create a new sketch that includes:
 
