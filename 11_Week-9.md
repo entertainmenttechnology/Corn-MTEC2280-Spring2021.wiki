@@ -3,9 +3,6 @@ Taking class feedback into account, you may submit a second iteration of your mi
   
 ### **Catch up (if needed)**    
 Please also take this time to check past assignments and your GitHub repository. Is anything missing? You can receive late credit for past assignments.    
-  
-### **Gather your Arduino kit and download software**       
-Wednesday, 4/7, we will begin to work with Arduino! Be sure to have your kit on hand. Before next class, please download the free Arduino software from: https://www.arduino.cc/en/Main/Software.   
 
 ### **RECOMMENDED: If Feeling Dusty on Electronics Concepts**         
 * [What is Electricity?](https://learn.sparkfun.com/tutorials/what-is-electricity)    
