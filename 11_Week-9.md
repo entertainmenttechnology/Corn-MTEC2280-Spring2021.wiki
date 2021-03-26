@@ -1,5 +1,5 @@
 ### **(OPTIONAL, STRONGLY ENCOURAGED) Midterm 2nd Iteration**    
-Taking class feedback into account, you may submit a second iteration of your midterm project. This is strongly recommended, paying particular attention now to user experience and tweaking as needed.  If submitting, this second iteration will carrying more weight in the overall midterm project grade than the first iteration. Push to GitHub as "Midterm_Final_V2". **Due Monday, 4/5.**    
+Taking class feedback into account, you may submit a second iteration of your midterm project. This is strongly recommended, paying particular attention now to user experience and tweaking as needed.  If submitting, this second iteration will carrying more weight in the overall midterm project grade than the first iteration. Push to GitHub as "Midterm_Final_V2". **Due Monday, 4/7.**    
   
 ### **Catch up (if needed)**    
 Please also take this time to check past assignments and your GitHub repository. Is anything missing? You can receive late credit for past assignments.    
@@ -20,7 +20,7 @@ What is the concept for your lighting pattern?
   
 _Note: After the pushbutton is released, it may take some time to return to the "off state", depending on how long your pattern takes to loop through. This is okay, as long as it returns to off at the end of the loop._  
 
-For class on **Wednesday, 11/7**, push your code to GitHub as SS6_YourTitle, and be prepared to show your completed study at the beginning of class via webcam and screenshare.  
+For class on **Wednesday, 4/7**, push your code to GitHub as SS6_YourTitle, and be prepared to show your completed study at the beginning of class via webcam and screenshare.  
   
 /////////////////////////
 
