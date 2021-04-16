@@ -36,7 +36,10 @@ _**Send proposals before class on 4/28 via Slack, as a PDF labeled as YourName_F
 
 ## Final Presentation (**Due Wednesday 5/19 or Friday 5/21, depending on sign up**):     
 * Your final presentation is to be 8 minutes long and must include:   
-  * a final brief description of your project (What is the project concept? How do you use it? How is it working technically?)    
+  * a final brief description of your project 
+  	* What is the project concept?
+  	* How do you use it?
+  	* How is it working technically?   
   * initial sketches
   * skills/techniques research
   * at least 3 photos/videos documenting your prototyping process 
