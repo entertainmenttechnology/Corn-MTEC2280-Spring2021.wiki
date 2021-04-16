@@ -32,20 +32,24 @@ _All of the items below must be complete for the proposal to receive a green lig
 * Include at least 3 links to precedent research (other projects with technical, conceptual, or aesthetic overlap).   
 * Create a calendar of tasks: Outline the steps for completing the project, with a proposed week by week timeline. Include any research, tutorials to complete, project iterations, and testing.              
    
-_**Send proposals before class on 4/28 via Slack, as a PDF labeled as YourName_FinalProjectProposal.PDF.**_      
-  
-## Final Deliverables (**Due Friday 5/21**): 
-* Your final presentation compressed into a PDF, sent via Slack. Presentation to be 8 minutes long and include:   
+_**Send proposals before class on 4/28 via Slack, as a PDF labeled as YourName_FinalProjectProposal.PDF.**_  
+
+## Final Presentation (**Due Wednesday 5/19 or Friday 5/21, depending on sign up**):     
+* Your final presentation is to be 8 minutes long and must include:   
   * a final brief description of your project (What is the project concept? How do you use it? How is it working technically?)    
   * initial sketches
   * skills/techniques research
   * at least 3 photos/videos documenting your prototyping process 
   * at least 3 photos documenting the completed project
-  * short video of final project (send separately on Slack documenting the project in action)
+  * short video of final project 
   * Answer to these questions:
   	* What are the biggest takeaways you had from the process?
   	* What challenges did you have along the way
   	* What would you differently or can improve upon?
+  
+## Final Deliverables (**Due Friday 5/21**): 
+* Your final presentation compressed into a PDF and sent via Slack.
+* Short video documenting the project in action
 * Final code submitted to GitHub as "FinalProject_title" 
 
 ## Code Notes:  
