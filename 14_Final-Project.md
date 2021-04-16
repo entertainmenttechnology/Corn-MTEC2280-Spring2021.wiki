@@ -65,7 +65,7 @@ _**Send proposals before class on 4/28 via Slack, as a PDF labeled as YourName_F
 * W 4/28 - Project proposal due      
 * W 5/5 - WIP check in due 
 * W 5/12 - System prototype presentation
-* W/F 5/19 or 5/21 -  Projects due / critiques / final deliverables due (will have sign ups for presentation date on 4/28)  
+* W 5/19 or F 5/21 -  Projects due / critiques / final deliverables due (will have sign ups for presentation date on 4/28)  
 
  ## Additional Fabrication Tips and Resources 
   
