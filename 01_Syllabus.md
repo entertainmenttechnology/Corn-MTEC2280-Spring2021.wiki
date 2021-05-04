@@ -262,7 +262,7 @@ TOPIC
 * Objects that see and display, hear and talk    
    
 TECHNIQUE   
-* Working with senr-triggered audio and video in Processing 
+* Working with sensor-triggered audio and video in Processing 
 * Demo + testing strategies   
 * Work on final projects       
    
